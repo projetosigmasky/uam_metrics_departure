@@ -20,7 +20,7 @@
         <a href="https://projetosigmasky.github.io/uam_metrics_wind/" data-run-link="wind">Vento</a>
         <a href="https://projetosigmasky.github.io/uam_metrics_blockage/" data-run-link="blockage">Bloqueio de espaço aéreo</a>
       </nav>
-      <p class="condition-note" style="margin:.35rem 0 0;font-size:.86rem;line-height:1.35;color:#52514e;max-width:70rem">Atraso de partida: cada eVTOL parte com um atraso aleatório, de uma distribuição normal de média zero e desvio-padrão de 120 s, com os valores negativos substituídos por zero; cerca de metade dos voos parte no horário, e o atraso médio é de 48 s. A programação nominal é mantida, sem replanejamento, e os helicópteros mantêm os seus horários. Como o atraso apenas desloca o voo no tempo, os tempos de voo e as distâncias são os da condição nominal; mudam os encontros entre as aeronaves. Os efeitos sobre os atrasos são analisados no relatório.</p>
+      <p class="condition-note" style="margin:.35rem 0 0;font-size:.86rem;line-height:1.35;color:#52514e;max-width:70rem">Atraso de partida: cada eVTOL parte com um atraso aleatório, de uma distribuição normal de média zero e desvio-padrão de 120 s, com os valores negativos substituídos por zero; cerca de metade dos voos parte no horário, e o atraso médio é de 48 s. A programação nominal é mantida, sem replanejamento, e os helicópteros mantêm os seus horários. Como o atraso apenas desloca o voo no tempo, os tempos de voo e as distâncias são os da condição nominal; mudam os encontros entre as aeronaves. O atraso aleatório é a própria perturbação: o atraso em solo mede só a reprogramação feita pela gestão do tráfego.</p>
       <div class="topbar-controls">
         <label id="day-filter">
           <span>Grupo de cenários</span>
@@ -213,7 +213,7 @@
         <h2>Equidade</h2>
         <section class="indicator-map" aria-labelledby="indicator-title-equity">
           <h3 id="indicator-title-equity">Pares origem–destino</h3>
-          <p>Os pares aparecem apenas como contexto geográfico. Os indicadores de equidade (atraso médio por grupo, dispersão de atraso e coeficiente de variação) estão no relatório, pois dependem dos atrasos em solo da programação, que não fazem parte destes dados.</p>
+          <p>Os pares aparecem apenas como contexto geográfico. Os indicadores de equidade (atraso médio por grupo, dispersão de atraso e coeficiente de variação) estão nos cartões abaixo, calculados com os atrasos em solo dos voos geridos.</p>
           <div class="od-layout"><aside class="od-filters" aria-label="Filtros de pares OD">
             <label>Voos por par (total nas réplicas)<select id="equity-minimum"><option value="1">Qualquer quantidade</option><option value="5">Pelo menos 5</option><option value="10">Pelo menos 10</option><option value="50">Pelo menos 50</option></select></label>
             <label>Exibir<select id="equity-limit"><option value="5">5 pares</option><option value="10">10 pares</option><option value="25">25 pares</option><option value="0">Todos</option></select></label>
@@ -272,11 +272,11 @@
     <script src="assets/vendor/leaflet/leaflet-heat.js"></script>
     <script src="assets/candidate_nodes.js?v=c6ae89e6bb80"></script>
     <script src="assets/waypoint_rankings.js?v=88197fca4419"></script>
-    <script src="assets/data_bundle.js?v=dbaaf160af9c"></script>
+    <script src="assets/data_bundle.js?v=9bc70abfa613"></script>
     <script src="assets/metric_catalog.js?v=4f6282c29072"></script>
     <script src="assets/scenario_catalog.js?v=7d82ec2bd1c7"></script>
     <script src="assets/lowc_criterios.js?v=426615412140"></script>
-    <script src="assets/dashboard.js?v=0d60d0f4c8a4"></script>
+    <script src="assets/dashboard.js?v=239dd93509a4"></script>
     <script src="assets/circea_model.js?v=cdb84f6afe57"></script>
     <script src="assets/maps.js?v=618b26fadee6"></script>
 </body>
