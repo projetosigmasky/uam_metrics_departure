@@ -7,7 +7,7 @@ corredores na REH compartilhada e o desconflito FCFS): 24 configurações (C1.x 
 - Execuções do orquestrador: `20261204_012420_43d93780` (C1 e C2), `20261204_144945_57a83f81` (C3 e C7) e `20261204_044811_7965045c` (C4 e C8).
 - Gerado com [projetosigmasky/uam_metrics](https://github.com/projetosigmasky/uam_metrics) `abfb216`
   (`generate_dashboard.py`), com LoWC de 1,0, 0,6 ou 0,3 NM conforme o perfil e 500 ft na vertical (no critério de
-  0,3 NM, sem os encontros entre eVTOL em pistas opostas dos corredores dedicados, a 0,25 NM por projeto), NMAC de
+  0,3 NM, sem os encontros entre eVTOL em trilhas opostas dos corredores dedicados, a 0,25 NM por projeto), NMAC de
   500 ft / 100 ft, TLS de 0,89 MAC por 10^5 h de voo e P(MAC|NMAC) = 1/423 = 0,0024, calibrada nos NMAC da C0
   com esfera de colisão de 15,2 m, sem as aproximações no mesmo sentido e os encontros de partida e chegada no mesmo terminal.
 - Ranking dos waypoints pelo P95 de operações por hora (`critical_waypoints.py`, 50 réplicas por configuração)
